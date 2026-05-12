@@ -1,0 +1,2 @@
+npx create-next-app@latest prompteasy --tailwind --typescript --eslint
+cd prompteasy
